@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.1
+
+- Refresh the Linux dependencies, including serde_json 1.0.157. Existing configuration and wire formats are unchanged. When upgrading from 0.3.x, review the 0.5.0 topic migration below.
+
 ## 0.5.0
 
 - **Migration:** an unconfigured installation now publishes below `/telemetry/can` instead of `/GOLF86/ECU/`. Set `mqtt_base_topic` explicitly to `/GOLF86/ECU/` before upgrading if consumers need the former default. Explicit settings and optional `car` namespaces keep their topics.
