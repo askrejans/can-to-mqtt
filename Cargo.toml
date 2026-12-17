@@ -1,6 +1,6 @@
 [package]
 name = "can-to-mqtt"
-version = "0.5.1"
+version = "0.5.2"
 edition = "2024"
 rust-version = "1.89"
 license = "GPL-3.0-only"
@@ -28,7 +28,6 @@ http-body-util = "0.1"
 serde = { version = "1.0", features = ["derive"] }
 serde_json = "1.0"
 sd-notify = "0.4"
-chrono = "0.4"
 libc = "0.2"
 getrandom = "0.4.3"
 subtle = "2.6.1"

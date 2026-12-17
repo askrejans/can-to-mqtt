@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.2
+
+- Remove the unused chrono dependency. See the 0.5.0 MQTT prefix change before upgrading from 0.3.x.
+
 ## 0.5.1
 
 - Refresh the Linux dependencies, including serde_json 1.0.157. Existing configuration and wire formats are unchanged. When upgrading from 0.3.x, review the 0.5.0 topic migration below.

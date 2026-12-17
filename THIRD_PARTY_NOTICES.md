@@ -1,6 +1,6 @@
 # Third-party notices
 
-First-party can-to-mqtt 0.5.1 is GPL-3.0-only. Third-party components retain the terms below; this table is generated from the exact Cargo.lock resolution, including build and platform-specific dependencies that may not be linked into every binary. Multiple-license choices remain available as specified upstream.
+First-party can-to-mqtt 0.5.2 is GPL-3.0-only. Third-party components retain the terms below; this table is generated from the exact Cargo.lock resolution, including build and platform-specific dependencies that may not be linked into every binary. Multiple-license choices remain available as specified upstream.
 
 Release archives include collected original license/copyright/notice texts in `licenses/third-party/`. Run `node scripts/collect-licenses.cjs <output-directory>` from the source checkout to regenerate them after `cargo fetch --locked`. The four overrides in `licenses/overrides/` record pinned upstream texts omitted from their crate packages. Bundled Paho C and OpenSSL notices are included separately inside their sys/source crate directories.
 
@@ -9,7 +9,6 @@ Linux system libraries such as glibc and libudev are supplied by the host distri
 | Crate | Version | Declared SPDX license | Upstream |
 | --- | --- | --- | --- |
 | aho-corasick | 1.1.5 | Unlicense OR MIT | [source](https://github.com/BurntSushi/aho-corasick) |
-| android_system_properties | 0.1.7 | MIT OR Apache-2.0 | [source](https://github.com/nical/android_system_properties) |
 | anstream | 1.0.1 | MIT OR Apache-2.0 | [source](https://github.com/rust-cli/anstyle.git) |
 | anstyle | 1.0.15 | MIT OR Apache-2.0 | [source](https://github.com/rust-cli/anstyle.git) |
 | anstyle-parse | 1.0.1 | MIT OR Apache-2.0 | [source](https://github.com/rust-cli/anstyle.git) |
@@ -30,7 +29,6 @@ Linux system libraries such as glibc and libudev are supplied by the host distri
 | cc | 1.14.0 | MIT OR Apache-2.0 | [source](https://github.com/rust-lang/cc-rs) |
 | cfg_aliases | 0.2.2 | MIT | [source](https://github.com/katharostech/cfg_aliases) |
 | cfg-if | 1.0.5 | MIT OR Apache-2.0 | [source](https://github.com/rust-lang/cfg-if) |
-| chrono | 0.4.46 | MIT OR Apache-2.0 | [source](https://github.com/chronotope/chrono) |
 | clap_builder | 4.6.10 | MIT OR Apache-2.0 | [source](https://github.com/clap-rs/clap) |
 | clap_derive | 4.6.9 | MIT OR Apache-2.0 | [source](https://github.com/clap-rs/clap) |
 | clap_lex | 1.1.2 | MIT OR Apache-2.0 | [source](https://github.com/clap-rs/clap) |
@@ -106,8 +104,6 @@ Linux system libraries such as glibc and libudev are supplied by the host distri
 | hyper | 1.13.1 | MIT | [source](https://github.com/hyperium/hyper) |
 | hyper-rustls | 0.27.10 | Apache-2.0 OR ISC OR MIT | [source](https://github.com/rustls/hyper-rustls) |
 | hyper-util | 0.1.22 | MIT | [source](https://github.com/hyperium/hyper-util) |
-| iana-time-zone | 0.1.65 | MIT OR Apache-2.0 | [source](https://github.com/strawlab/iana-time-zone) |
-| iana-time-zone-haiku | 0.1.2 | MIT OR Apache-2.0 | [source](https://github.com/strawlab/iana-time-zone) |
 | ident_case | 1.0.1 | MIT/Apache-2.0 | [source](https://github.com/TedDriggs/ident_case) |
 | indexmap | 2.15.0 | Apache-2.0 OR MIT | [source](https://github.com/indexmap-rs/indexmap) |
 | ipnet | 2.12.3 | MIT OR Apache-2.0 | [source](https://github.com/krisprice/ipnet) |
@@ -138,7 +134,6 @@ Linux system libraries such as glibc and libudev are supplied by the host distri
 | neli-proc-macros | 0.2.2 | BSD-3-Clause | [source](https://github.com/jbaublitz/neli) |
 | nix | 0.31.4 | MIT | [source](https://github.com/nix-rust/nix) |
 | nu-ansi-term | 0.50.3 | MIT | [source](https://github.com/nushell/nu-ansi-term) |
-| num-traits | 0.2.19 | MIT OR Apache-2.0 | [source](https://github.com/rust-num/num-traits) |
 | once_cell_polyfill | 1.70.2 | MIT OR Apache-2.0 | [source](https://github.com/polyfill-rs/once_cell_polyfill) |
 | once_cell | 1.21.4 | MIT OR Apache-2.0 | [source](https://github.com/matklad/once_cell) |
 | openssl-probe | 0.2.2 | MIT OR Apache-2.0 | [source](https://github.com/rustls/openssl-probe) |
@@ -256,13 +251,9 @@ Linux system libraries such as glibc and libudev are supplied by the host distri
 | windows_x86_64_gnu | 0.52.6 | MIT OR Apache-2.0 | [source](https://github.com/microsoft/windows-rs) |
 | windows_x86_64_gnullvm | 0.52.6 | MIT OR Apache-2.0 | [source](https://github.com/microsoft/windows-rs) |
 | windows_x86_64_msvc | 0.52.6 | MIT OR Apache-2.0 | [source](https://github.com/microsoft/windows-rs) |
-| windows-core | 0.62.2 | MIT OR Apache-2.0 | [source](https://github.com/microsoft/windows-rs) |
-| windows-implement | 0.60.2 | MIT OR Apache-2.0 | [source](https://github.com/microsoft/windows-rs) |
-| windows-interface | 0.59.3 | MIT OR Apache-2.0 | [source](https://github.com/microsoft/windows-rs) |
 | windows-link | 0.101.0 | MIT OR Apache-2.0 | [source](https://github.com/microsoft/windows-rs) |
 | windows-link | 0.2.1 | MIT OR Apache-2.0 | [source](https://github.com/microsoft/windows-rs) |
 | windows-result | 0.4.1 | MIT OR Apache-2.0 | [source](https://github.com/microsoft/windows-rs) |
-| windows-strings | 0.5.1 | MIT OR Apache-2.0 | [source](https://github.com/microsoft/windows-rs) |
 | windows-sys | 0.101.0 | MIT OR Apache-2.0 | [source](https://github.com/microsoft/windows-rs) |
 | windows-sys | 0.52.0 | MIT OR Apache-2.0 | [source](https://github.com/microsoft/windows-rs) |
 | windows-sys | 0.61.2 | MIT OR Apache-2.0 | [source](https://github.com/microsoft/windows-rs) |
