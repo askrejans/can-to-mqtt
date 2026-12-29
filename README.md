@@ -25,13 +25,23 @@ Standard OBD cannot produce manufacturer-specific race data that the vehicle doe
 
 ## Run on Linux
 
-Download the release archive for Linux ARM64 (64-bit Raspberry Pi / ARM computers) or Linux x86-64. The binaries target glibc 2.28 or newer; use a matching modern distribution with the libudev runtime library installed (`libudev1` on Debian/Ubuntu). Extract it and keep the included license and notices with it.
+One command adds the signed G86 package repository (APT for Debian, Ubuntu and
+Raspberry Pi OS, DNF for Fedora/RHEL) and installs the bridge. 64-bit ARM and
+x86 with glibc 2.28 or newer are supported.
 
 ```sh
-./can-to-mqtt version
-cp example.settings.toml settings.toml
-# Edit settings.toml: select your CAN interface, topic prefix and broker.
-./can-to-mqtt --config settings.toml validate-config
+curl -fsSL https://g86racing.com/packages/install.sh | sh -s -- can-to-mqtt
+sudo nano /etc/can-to-mqtt/settings.toml      # CAN interface, topic prefix, broker
+sudo can-to-mqtt --config /etc/can-to-mqtt/settings.toml validate-config
+sudo systemctl enable --now can-to-mqtt
+```
+
+Upgrades keep your settings and restart a running service. To try it without
+installing, unpack the `.tar.gz` of the
+[latest release](https://github.com/askrejans/can-to-mqtt/releases/latest):
+
+```sh
+cp settings.toml.example settings.toml
 ./can-to-mqtt --config settings.toml
 ```
 
@@ -117,7 +127,7 @@ Optional Prometheus endpoints bind to `127.0.0.1:9090`: `/metrics`, `/health`, `
 
 ## Build and verify locally
 
-Rust 1.89 or newer, a C/C++ build toolchain, CMake and pkg-config are required. Linux also needs development headers for libudev (`libudev-dev` on Debian/Ubuntu). MQTT TLS dependencies are built from the locked vendored OpenSSL crate.
+Rust 1.89 or newer, a C/C++ build toolchain, CMake and pkg-config are required. MQTT TLS dependencies are built from the locked vendored OpenSSL crate.
 
 ```sh
 cargo build --release --locked

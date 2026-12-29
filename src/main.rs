@@ -33,12 +33,12 @@ async fn main() -> Result<(), AppError> {
     if let Commands::Daemon { pid_file, systemd } = cli.effective_command() {
         std::fs::write(pid_file, std::process::id().to_string())?;
         if *systemd {
-            let _ = sd_notify::notify(false, &[sd_notify::NotifyState::Ready]);
+            let _ = sd_notify::notify(&[sd_notify::NotifyState::Ready]);
         }
         let result = can_to_mqtt::runtime::run(config, cli.web_only).await;
         let _ = std::fs::remove_file(pid_file);
         if *systemd {
-            let _ = sd_notify::notify(false, &[sd_notify::NotifyState::Stopping]);
+            let _ = sd_notify::notify(&[sd_notify::NotifyState::Stopping]);
         }
         return result;
     }

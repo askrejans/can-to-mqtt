@@ -1,10 +1,10 @@
 # Third-party notices
 
-First-party can-to-mqtt 0.5.2 is GPL-3.0-only. Third-party components retain the terms below; this table is generated from the exact Cargo.lock resolution, including build and platform-specific dependencies that may not be linked into every binary. Multiple-license choices remain available as specified upstream.
+First-party can-to-mqtt 0.5.3 is GPL-3.0-only. Third-party components retain the terms below; this table is generated from the exact Cargo.lock resolution, including build and platform-specific dependencies that may not be linked into every binary. Multiple-license choices remain available as specified upstream.
 
 Release archives include collected original license/copyright/notice texts in `licenses/third-party/`. Run `node scripts/collect-licenses.cjs <output-directory>` from the source checkout to regenerate them after `cargo fetch --locked`. The four overrides in `licenses/overrides/` record pinned upstream texts omitted from their crate packages. Bundled Paho C and OpenSSL notices are included separately inside their sys/source crate directories.
 
-Linux system libraries such as glibc and libudev are supplied by the host distribution, not included in these archives. Their runtime packages retain their own licensing and source distribution terms. The vendored OpenSSL source crate currently contains OpenSSL 3.6.3; this is the latest compatible published crate in this lockfile and is not a claim that upstream OpenSSL has no newer release.
+Linux system libraries such as glibc are supplied by the host distribution, not included in these archives. Their runtime packages retain their own licensing and source distribution terms. The vendored OpenSSL source crate currently contains OpenSSL 3.6.3; this is the latest compatible published crate in this lockfile and is not a claim that upstream OpenSSL has no newer release.
 
 | Crate | Version | Declared SPDX license | Upstream |
 | --- | --- | --- | --- |
@@ -16,19 +16,20 @@ Linux system libraries such as glibc and libudev are supplied by the host distri
 | anstyle-wincon | 3.0.12 | MIT OR Apache-2.0 | [source](https://github.com/rust-cli/anstyle.git) |
 | arraydeque | 0.5.1 | MIT/Apache-2.0 | [source](https://github.com/andylokandy/arraydeque) |
 | async-channel | 2.5.0 | Apache-2.0 OR MIT | [source](https://github.com/smol-rs/async-channel) |
-| async-trait | 0.1.92 | MIT OR Apache-2.0 | [source](https://github.com/dtolnay/async-trait) |
+| async-trait | 0.1.95 | MIT OR Apache-2.0 | [source](https://github.com/dtolnay/async-trait) |
 | atomic-waker | 1.1.2 | Apache-2.0 OR MIT | [source](https://github.com/smol-rs/atomic-waker) |
-| autocfg | 1.5.1 | Apache-2.0 OR MIT | [source](https://github.com/cuviper/autocfg) |
+| autocfg | 1.5.2 | Apache-2.0 OR MIT | [source](https://github.com/cuviper/autocfg) |
 | aws-lc-rs | 1.20.0 | ISC AND (Apache-2.0 OR ISC) | [source](https://github.com/aws/aws-lc-rs) |
 | aws-lc-sys | 0.48.0 | ISC AND (Apache-2.0 OR ISC) AND Apache-2.0 AND MIT AND BSD-3-Clause AND (Apache-2.0 OR ISC OR MIT) AND (Apache-2.0 OR ISC OR MIT-0) | [source](https://github.com/aws/aws-lc-rs) |
-| base64 | 0.22.1 | MIT OR Apache-2.0 | [source](https://github.com/marshallpierce/rust-base64) |
-| bitflags | 2.13.2 | MIT OR Apache-2.0 | [source](https://github.com/bitflags/bitflags) |
+| base64 | 0.23.1 | MIT OR Apache-2.0 | [source](https://github.com/marshallpierce/rust-base64) |
+| bitflags | 2.13.3 | MIT OR Apache-2.0 | [source](https://github.com/bitflags/bitflags) |
 | bumpalo | 3.20.4 | MIT OR Apache-2.0 | [source](https://github.com/fitzgen/bumpalo) |
 | byteorder | 1.5.1 | Unlicense OR MIT | [source](https://github.com/BurntSushi/byteorder) |
 | bytes | 1.12.2 | MIT | [source](https://github.com/tokio-rs/bytes) |
-| cc | 1.14.0 | MIT OR Apache-2.0 | [source](https://github.com/rust-lang/cc-rs) |
+| cc | 1.16.0 | MIT OR Apache-2.0 | [source](https://github.com/rust-lang/cc-rs) |
 | cfg_aliases | 0.2.2 | MIT | [source](https://github.com/katharostech/cfg_aliases) |
 | cfg-if | 1.0.5 | MIT OR Apache-2.0 | [source](https://github.com/rust-lang/cfg-if) |
+| chacha20 | 0.10.2 | MIT OR Apache-2.0 | [source](https://github.com/RustCrypto/stream-ciphers) |
 | clap_builder | 4.6.10 | MIT OR Apache-2.0 | [source](https://github.com/clap-rs/clap) |
 | clap_derive | 4.6.9 | MIT OR Apache-2.0 | [source](https://github.com/clap-rs/clap) |
 | clap_lex | 1.1.2 | MIT OR Apache-2.0 | [source](https://github.com/clap-rs/clap) |
@@ -43,8 +44,8 @@ Linux system libraries such as glibc and libudev are supplied by the host distri
 | core_detect | 1.0.0 | MIT/Apache-2.0 | [source](https://github.com/thomcc/core_detect) |
 | core-foundation | 0.10.1 | MIT OR Apache-2.0 | [source](https://github.com/servo/core-foundation-rs) |
 | core-foundation-sys | 0.8.7 | MIT OR Apache-2.0 | [source](https://github.com/servo/core-foundation-rs) |
+| cpufeatures | 0.3.2 | MIT OR Apache-2.0 | [source](https://github.com/RustCrypto/utils) |
 | crossbeam-channel | 0.5.17 | MIT OR Apache-2.0 | [source](https://github.com/crossbeam-rs/crossbeam) |
-| crossbeam-epoch | 0.9.21 | MIT OR Apache-2.0 | [source](https://github.com/crossbeam-rs/crossbeam) |
 | crossbeam-utils | 0.8.23 | MIT OR Apache-2.0 | [source](https://github.com/crossbeam-rs/crossbeam) |
 | crunchy | 0.2.4 | MIT | [source](https://github.com/eira-fransham/crunchy) |
 | csv | 1.4.0 | Unlicense/MIT | [source](https://github.com/BurntSushi/rust-csv) |
@@ -64,7 +65,7 @@ Linux system libraries such as glibc and libudev are supplied by the host distri
 | encode_unicode | 1.0.0 | Apache-2.0 OR MIT | [source](https://github.com/tormol/encode_unicode) |
 | encoding_rs | 0.8.44 | (Apache-2.0 OR MIT) AND BSD-3-Clause | [source](https://github.com/hsivonen/encoding_rs) |
 | equivalent | 1.0.3 | Apache-2.0 OR MIT | [source](https://github.com/indexmap-rs/equivalent) |
-| erased-serde | 0.4.11 | MIT OR Apache-2.0 | [source](https://github.com/dtolnay/erased-serde) |
+| erased-serde | 0.4.12 | MIT OR Apache-2.0 | [source](https://github.com/dtolnay/erased-serde) |
 | errno | 0.3.15 | MIT OR Apache-2.0 | [source](https://github.com/lambda-fairy/rust-errno) |
 | event-listener | 5.4.2 | Apache-2.0 OR MIT | [source](https://github.com/smol-rs/event-listener) |
 | event-listener-strategy | 0.5.4 | Apache-2.0 OR MIT | [source](https://github.com/smol-rs/event-listener-strategy) |
@@ -84,9 +85,8 @@ Linux system libraries such as glibc and libudev are supplied by the host distri
 | futures-util | 0.3.34 | MIT OR Apache-2.0 | [source](https://github.com/rust-lang/futures-rs) |
 | generator | 0.8.11 | MIT/Apache-2.0 | [source](https://github.com/Xudong-Huang/generator-rs.git) |
 | getrandom | 0.2.17 | MIT OR Apache-2.0 | [source](https://github.com/rust-random/getrandom) |
-| getrandom | 0.3.4 | MIT OR Apache-2.0 | [source](https://github.com/rust-random/getrandom) |
 | getrandom | 0.4.4 | MIT OR Apache-2.0 | [source](https://github.com/rust-random/getrandom) |
-| getset | 0.1.7 | MIT | [source](https://github.com/jbaublitz/getset) |
+| getset | 0.1.8 | MIT | [source](https://github.com/jbaublitz/getset) |
 | h2 | 0.4.21 | MIT | [source](https://github.com/hyperium/h2) |
 | hashbag | 0.1.13 | MIT OR Apache-2.0 | [source](https://github.com/jonhoo/hashbag.git) |
 | hashbrown | 0.14.5 | MIT OR Apache-2.0 | [source](https://github.com/rust-lang/hashbrown) |
@@ -100,22 +100,22 @@ Linux system libraries such as glibc and libudev are supplied by the host distri
 | http-body | 1.1.0 | MIT | [source](https://github.com/hyperium/http-body) |
 | http-body-util | 0.1.5 | MIT | [source](https://github.com/hyperium/http-body) |
 | httparse | 1.10.1 | MIT OR Apache-2.0 | [source](https://github.com/seanmonstar/httparse) |
-| httpdate | 1.0.3 | MIT OR Apache-2.0 | [source](https://github.com/pyfisch/httpdate) |
+| httpdate | 1.0.4 | MIT OR Apache-2.0 | [source](https://github.com/pyfisch/httpdate) |
 | hyper | 1.13.1 | MIT | [source](https://github.com/hyperium/hyper) |
-| hyper-rustls | 0.27.10 | Apache-2.0 OR ISC OR MIT | [source](https://github.com/rustls/hyper-rustls) |
-| hyper-util | 0.1.22 | MIT | [source](https://github.com/hyperium/hyper-util) |
+| hyper-rustls | 0.27.11 | Apache-2.0 OR ISC OR MIT | [source](https://github.com/rustls/hyper-rustls) |
+| hyper-util | 0.1.23 | MIT | [source](https://github.com/hyperium/hyper-util) |
 | ident_case | 1.0.1 | MIT/Apache-2.0 | [source](https://github.com/TedDriggs/ident_case) |
 | indexmap | 2.15.0 | Apache-2.0 OR MIT | [source](https://github.com/indexmap-rs/indexmap) |
 | ipnet | 2.12.3 | MIT OR Apache-2.0 | [source](https://github.com/krisprice/ipnet) |
 | is_terminal_polyfill | 1.70.2 | MIT OR Apache-2.0 | [source](https://github.com/polyfill-rs/is_terminal_polyfill) |
 | is-terminal | 0.4.17 | MIT | [source](https://github.com/sunfishcode/is-terminal) |
 | itoa | 1.0.19 | MIT OR Apache-2.0 | [source](https://github.com/dtolnay/itoa) |
-| jobserver | 0.1.35 | MIT OR Apache-2.0 | [source](https://github.com/rust-lang/jobserver-rs) |
-| js-sys | 0.3.107 | MIT OR Apache-2.0 | [source](https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/js-sys) |
-| json5 | 1.3.8 | MIT | [source](https://github.com/callum-oakley/json5-rs) |
+| jobserver | 0.1.36 | MIT OR Apache-2.0 | [source](https://github.com/rust-lang/jobserver-rs) |
+| js-sys | 0.3.108 | MIT OR Apache-2.0 | [source](https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/js-sys) |
+| json5 | 1.3.9 | MIT | [source](https://github.com/callum-oakley/json5-rs) |
 | lazy_static | 1.5.1 | MIT OR Apache-2.0 | [source](https://github.com/rust-lang-nursery/lazy-static.rs) |
 | left-right | 0.11.8 | MIT OR Apache-2.0 | [source](https://github.com/jonhoo/left-right.git) |
-| libc | 0.2.191 | MIT OR Apache-2.0 | [source](https://github.com/rust-lang/libc) |
+| libc | 0.2.192 | MIT OR Apache-2.0 | [source](https://github.com/rust-lang/libc) |
 | libredox | 0.1.25 | MIT | [source](https://gitlab.redox-os.org/redox-os/libredox.git) |
 | linux-raw-sys | 0.12.1 | Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT | [source](https://github.com/sunfishcode/linux-raw-sys) |
 | lock_api | 0.4.14 | MIT OR Apache-2.0 | [source](https://github.com/Amanieu/parking_lot) |
@@ -124,9 +124,9 @@ Linux system libraries such as glibc and libudev are supplied by the host distri
 | matchers | 0.2.0 | MIT | [source](https://github.com/hawkw/matchers) |
 | memchr | 2.8.4 | Unlicense OR MIT | [source](https://github.com/BurntSushi/memchr) |
 | memoffset | 0.9.1 | MIT | [source](https://github.com/Gilnaa/memoffset) |
-| metrics | 0.24.6 | MIT | [source](https://github.com/metrics-rs/metrics) |
-| metrics-exporter-prometheus | 0.18.3 | MIT AND Apache-2.0 | [source](https://github.com/metrics-rs/metrics) |
-| metrics-util | 0.20.4 | MIT | [source](https://github.com/metrics-rs/metrics) |
+| metrics | 0.25.1 | MIT | [source](https://github.com/metrics-rs/metrics) |
+| metrics-exporter-prometheus | 0.19.0 | MIT AND Apache-2.0 | [source](https://github.com/metrics-rs/metrics) |
+| metrics-util | 0.21.0 | MIT | [source](https://github.com/metrics-rs/metrics) |
 | mio | 1.2.6 | MIT | [source](https://github.com/tokio-rs/mio) |
 | multiversion_no_op | 1.0.0 | Apache-2.0 OR MIT | [source](https://github.com/hsivonen/multiversion_no_op) |
 | nb | 1.1.0 | MIT OR Apache-2.0 | [source](https://github.com/rust-embedded/nb) |
@@ -137,11 +137,11 @@ Linux system libraries such as glibc and libudev are supplied by the host distri
 | once_cell_polyfill | 1.70.2 | MIT OR Apache-2.0 | [source](https://github.com/polyfill-rs/once_cell_polyfill) |
 | once_cell | 1.21.4 | MIT OR Apache-2.0 | [source](https://github.com/matklad/once_cell) |
 | openssl-probe | 0.2.2 | MIT OR Apache-2.0 | [source](https://github.com/rustls/openssl-probe) |
-| openssl-src | 300.6.1+3.6.3 | MIT/Apache-2.0 | [source](https://github.com/alexcrichton/openssl-src-rs) |
-| openssl-sys | 0.9.118 | MIT | [source](https://github.com/rust-openssl/rust-openssl) |
+| openssl-src | 400.1.0+4.1.0 | MIT/Apache-2.0 | [source](https://github.com/alexcrichton/openssl-src-rs) |
+| openssl-sys | 0.9.119 | MIT | [source](https://github.com/rust-openssl/rust-openssl) |
 | ordered-multimap | 0.7.3 | MIT | [source](https://github.com/sgodwincs/ordered-multimap-rs) |
-| paho-mqtt | 0.14.0 | EPL-2.0 | [source](https://github.com/eclipse/paho.mqtt.rust) |
-| paho-mqtt-sys | 0.11.0 | EPL-2.0 | [source](https://github.com/eclipse/paho.mqtt.rust) |
+| paho-mqtt | 0.14.2 | EPL-2.0 | [source](https://github.com/eclipse/paho.mqtt.rust) |
+| paho-mqtt-sys | 0.11.1 | EPL-2.0 | [source](https://github.com/eclipse/paho.mqtt.rust) |
 | parking_lot_core | 0.9.12 | MIT OR Apache-2.0 | [source](https://github.com/Amanieu/parking_lot) |
 | parking_lot | 0.12.5 | MIT OR Apache-2.0 | [source](https://github.com/Amanieu/parking_lot) |
 | parking | 2.2.1 | Apache-2.0 OR MIT | [source](https://github.com/smol-rs/parking) |
@@ -149,17 +149,14 @@ Linux system libraries such as glibc and libudev are supplied by the host distri
 | pin-project-lite | 0.2.19 | Apache-2.0 OR MIT | [source](https://github.com/taiki-e/pin-project-lite) |
 | pkg-config | 0.3.34 | MIT OR Apache-2.0 | [source](https://github.com/rust-lang/pkg-config-rs) |
 | portable-atomic | 1.15.0 | Apache-2.0 OR MIT | [source](https://github.com/taiki-e/portable-atomic) |
-| ppv-lite86 | 0.2.21 | MIT OR Apache-2.0 | [source](https://github.com/cryptocorrosion/cryptocorrosion) |
 | prettytable-rs | 0.10.0 | BSD-3-Clause | [source](https://github.com/phsym/prettytable-rs) |
-| proc-macro2 | 1.0.107 | MIT OR Apache-2.0 | [source](https://github.com/dtolnay/proc-macro2) |
+| proc-macro2 | 1.0.113 | MIT OR Apache-2.0 | [source](https://github.com/dtolnay/proc-macro2) |
 | quanta | 0.12.6 | MIT | [source](https://github.com/metrics-rs/quanta) |
 | quote | 1.0.47 | MIT OR Apache-2.0 | [source](https://github.com/dtolnay/quote) |
-| r-efi | 5.3.0 | MIT OR Apache-2.0 OR LGPL-2.1-or-later | [source](https://github.com/r-efi/r-efi) |
 | r-efi | 7.2.0 | MIT OR Apache-2.0 OR LGPL-2.1-or-later | [source](https://github.com/r-efi/r-efi) |
-| rand_chacha | 0.9.0 | MIT OR Apache-2.0 | [source](https://github.com/rust-random/rand) |
-| rand_core | 0.9.5 | MIT OR Apache-2.0 | [source](https://github.com/rust-random/rand) |
-| rand_xoshiro | 0.7.0 | MIT OR Apache-2.0 | [source](https://github.com/rust-random/rngs) |
-| rand | 0.9.5 | MIT OR Apache-2.0 | [source](https://github.com/rust-random/rand) |
+| rand_core | 0.10.1 | MIT OR Apache-2.0 | [source](https://github.com/rust-random/rand_core) |
+| rand_xoshiro | 0.8.2 | MIT OR Apache-2.0 | [source](https://github.com/rust-random/rngs) |
+| rand | 0.10.5 | MIT OR Apache-2.0 | [source](https://github.com/rust-random/rand) |
 | rapidhash | 4.5.1 | MIT OR Apache-2.0 | [source](https://github.com/hoxxep/rapidhash) |
 | raw-cpuid | 11.6.0 | MIT | [source](https://github.com/gz/rust-cpuid) |
 | redox_syscall | 0.5.18 | MIT | [source](https://gitlab.redox-os.org/redox-os/syscall) |
@@ -178,7 +175,7 @@ Linux system libraries such as glibc and libudev are supplied by the host distri
 | schannel | 0.1.31 | MIT | [source](https://github.com/steffengy/schannel-rs) |
 | scoped-tls | 1.0.1 | MIT/Apache-2.0 | [source](https://github.com/alexcrichton/scoped-tls) |
 | scopeguard | 1.2.0 | MIT OR Apache-2.0 | [source](https://github.com/bluss/scopeguard) |
-| sd-notify | 0.4.5 | MIT OR Apache-2.0 | [source](https://github.com/lnicola/sd-notify) |
+| sd-notify | 0.5.1 | MIT OR Apache-2.0 | [source](https://github.com/lnicola/sd-notify) |
 | security-framework | 3.7.0 | MIT OR Apache-2.0 | [source](https://github.com/kornelski/rust-security-framework) |
 | security-framework-sys | 2.17.0 | MIT OR Apache-2.0 | [source](https://github.com/kornelski/rust-security-framework) |
 | serde_core | 1.0.230 | MIT OR Apache-2.0 | [source](https://github.com/serde-rs/serde) |
@@ -191,24 +188,24 @@ Linux system libraries such as glibc and libudev are supplied by the host distri
 | shlex | 2.0.1 | MIT OR Apache-2.0 | [source](https://github.com/comex/rust-shlex) |
 | signal-hook-registry | 1.4.9 | MIT OR Apache-2.0 | [source](https://github.com/vorner/signal-hook) |
 | simdutf8 | 0.1.5 | MIT OR Apache-2.0 | [source](https://github.com/rusticstuff/simdutf8) |
-| sketches-ddsketch | 0.3.2 | Apache-2.0 | [source](https://github.com/mheffner/rust-sketches-ddsketch) |
+| sketches-ddsketch | 0.4.2 | Apache-2.0 | [source](https://github.com/mheffner/rust-sketches-ddsketch) |
 | slab | 0.4.12 | MIT | [source](https://github.com/tokio-rs/slab) |
-| smallvec | 1.16.6 | MIT OR Apache-2.0 | [source](https://github.com/smallvec/smallvec) |
+| smallvec | 1.16.7 | MIT OR Apache-2.0 | [source](https://github.com/smallvec/smallvec) |
 | socket2 | 0.6.7 | MIT OR Apache-2.0 | [source](https://github.com/rust-lang/socket2) |
 | socketcan | 4.0.0 | MIT | [source](https://github.com/mbr/socketcan-rs) |
 | strsim | 0.11.1 | MIT | [source](https://github.com/rapidfuzz/strsim-rs) |
 | subtle | 2.6.1 | BSD-3-Clause | [source](https://github.com/dalek-cryptography/subtle) |
 | syn | 2.0.119 | MIT OR Apache-2.0 | [source](https://github.com/dtolnay/syn) |
-| syn | 3.0.10 | MIT OR Apache-2.0 | [source](https://github.com/dtolnay/syn) |
+| syn | 3.0.12 | MIT OR Apache-2.0 | [source](https://github.com/dtolnay/syn) |
 | sync_wrapper | 1.0.3 | Apache-2.0 | [source](https://github.com/Actyx/sync_wrapper) |
 | term | 0.7.0 | MIT/Apache-2.0 | [source](https://github.com/Stebalien/term) |
 | thiserror | 1.0.69 | MIT OR Apache-2.0 | [source](https://github.com/dtolnay/thiserror) |
-| thiserror | 2.0.21 | MIT OR Apache-2.0 | [source](https://github.com/dtolnay/thiserror) |
+| thiserror | 2.0.27 | MIT OR Apache-2.0 | [source](https://github.com/dtolnay/thiserror) |
 | thiserror-impl | 1.0.69 | MIT OR Apache-2.0 | [source](https://github.com/dtolnay/thiserror) |
-| thiserror-impl | 2.0.21 | MIT OR Apache-2.0 | [source](https://github.com/dtolnay/thiserror) |
+| thiserror-impl | 2.0.27 | MIT OR Apache-2.0 | [source](https://github.com/dtolnay/thiserror) |
 | thread_local | 1.1.10 | MIT OR Apache-2.0 | [source](https://github.com/Amanieu/thread_local-rs) |
 | tiny-keccak | 2.0.2 | CC0-1.0 | [crate](https://crates.io/crates/tiny-keccak/2.0.2) |
-| tokio | 1.54.2 | MIT | [source](https://github.com/tokio-rs/tokio) |
+| tokio | 1.55.1 | MIT | [source](https://github.com/tokio-rs/tokio) |
 | tokio-macros | 2.7.2 | MIT | [source](https://github.com/tokio-rs/tokio) |
 | tokio-rustls | 0.26.6 | MIT OR Apache-2.0 | [source](https://github.com/rustls/tokio-rustls) |
 | tokio-util | 0.7.20 | MIT | [source](https://github.com/tokio-rs/tokio) |
@@ -217,11 +214,11 @@ Linux system libraries such as glibc and libudev are supplied by the host distri
 | toml_writer | 1.2.0+spec-1.1.0 | MIT OR Apache-2.0 | [source](https://github.com/toml-rs/toml) |
 | toml | 1.2.3+spec-1.1.0 | MIT OR Apache-2.0 | [source](https://github.com/toml-rs/toml) |
 | tower-service | 0.3.3 | MIT | [source](https://github.com/tower-rs/tower) |
-| tracing | 0.1.44 | MIT | [source](https://github.com/tokio-rs/tracing) |
+| tracing | 0.1.45 | MIT | [source](https://github.com/tokio-rs/tracing) |
 | tracing-attributes | 0.1.32 | MIT | [source](https://github.com/tokio-rs/tracing) |
 | tracing-core | 0.1.37 | MIT | [source](https://github.com/tokio-rs/tracing) |
 | tracing-log | 0.2.0 | MIT | [source](https://github.com/tokio-rs/tracing) |
-| tracing-subscriber | 0.3.23 | MIT | [source](https://github.com/tokio-rs/tracing) |
+| tracing-subscriber | 0.3.24 | MIT | [source](https://github.com/tokio-rs/tracing) |
 | try-lock | 0.2.5 | MIT | [source](https://github.com/seanmonstar/try-lock) |
 | typeid | 1.0.3 | MIT OR Apache-2.0 | [source](https://github.com/dtolnay/typeid) |
 | ucd-trie | 0.1.8 | MIT OR Apache-2.0 | [source](https://github.com/BurntSushi/ucd-generate) |
@@ -234,12 +231,11 @@ Linux system libraries such as glibc and libudev are supplied by the host distri
 | vcpkg | 0.2.15 | MIT/Apache-2.0 | [source](https://github.com/mcgoo/vcpkg-rs) |
 | want | 0.3.2 | MIT | [source](https://github.com/seanmonstar/want) |
 | wasi | 0.11.1+wasi-snapshot-preview1 | Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT | [source](https://github.com/bytecodealliance/wasi) |
-| wasip2 | 1.0.4+wasi-0.2.12 | Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT | [source](https://github.com/bytecodealliance/wasi-rs) |
-| wasm-bindgen | 0.2.130 | MIT OR Apache-2.0 | [source](https://github.com/wasm-bindgen/wasm-bindgen) |
-| wasm-bindgen-macro | 0.2.130 | MIT OR Apache-2.0 | [source](https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/macro) |
-| wasm-bindgen-macro-support | 0.2.130 | MIT OR Apache-2.0 | [source](https://github.com/wasm-bindgen/wasm-bindgen/tree/main/crates/macro-support) |
-| wasm-bindgen-shared | 0.2.130 | MIT OR Apache-2.0 | [source](https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/shared) |
-| web-sys | 0.3.107 | MIT OR Apache-2.0 | [source](https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/web-sys) |
+| wasm-bindgen | 0.2.131 | MIT OR Apache-2.0 | [source](https://github.com/wasm-bindgen/wasm-bindgen) |
+| wasm-bindgen-macro | 0.2.131 | MIT OR Apache-2.0 | [source](https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/macro) |
+| wasm-bindgen-macro-support | 0.2.131 | MIT OR Apache-2.0 | [source](https://github.com/wasm-bindgen/wasm-bindgen/tree/main/crates/macro-support) |
+| wasm-bindgen-shared | 0.2.131 | MIT OR Apache-2.0 | [source](https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/shared) |
+| web-sys | 0.3.108 | MIT OR Apache-2.0 | [source](https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/web-sys) |
 | winapi | 0.3.9 | MIT/Apache-2.0 | [source](https://github.com/retep998/winapi-rs) |
 | winapi-i686-pc-windows-gnu | 0.4.0 | MIT/Apache-2.0 | [source](https://github.com/retep998/winapi-rs) |
 | winapi-x86_64-pc-windows-gnu | 0.4.0 | MIT/Apache-2.0 | [source](https://github.com/retep998/winapi-rs) |
@@ -259,9 +255,6 @@ Linux system libraries such as glibc and libudev are supplied by the host distri
 | windows-sys | 0.61.2 | MIT OR Apache-2.0 | [source](https://github.com/microsoft/windows-rs) |
 | windows-targets | 0.52.6 | MIT OR Apache-2.0 | [source](https://github.com/microsoft/windows-rs) |
 | winnow | 1.0.5 | MIT | [source](https://github.com/winnow-rs/winnow) |
-| wit-bindgen | 0.57.1 | Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT | [source](https://github.com/bytecodealliance/wit-bindgen) |
 | yaml-rust2 | 0.11.1 | MIT OR Apache-2.0 | [source](https://github.com/Ethiraric/yaml-rust2) |
-| zerocopy | 0.8.66 | BSD-2-Clause OR Apache-2.0 OR MIT | [source](https://github.com/google/zerocopy) |
-| zerocopy-derive | 0.8.66 | BSD-2-Clause OR Apache-2.0 OR MIT | [source](https://github.com/google/zerocopy) |
 | zeroize | 1.9.2 | Apache-2.0 OR MIT | [source](https://github.com/RustCrypto/utils) |
 | zmij | 1.0.23 | MIT | [source](https://github.com/dtolnay/zmij) |

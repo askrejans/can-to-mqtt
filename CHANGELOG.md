@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.5.3 - 2026-12-29
+
+- Install with one command: `curl -fsSL https://g86racing.com/packages/install.sh | sh -s -- can-to-mqtt`.
+- Package upgrades restart a running service. Before, an upgrade stopped and disabled it.
+- A new installation gets a ready `/etc/can-to-mqtt/settings.toml` instead of only the example. Existing settings are kept.
+- The installed service uses the hardened unit from `contrib/` with systemd readiness and watchdog.
+- Update all dependencies, including metrics 0.25 and sd-notify 0.5, and drop lazy_static. Settings, topics and data formats are unchanged.
+- Replace the package builder with a shorter one that needs no Docker, and add the licence texts of all linked crates to every package.
+
 ## 0.5.2
 
 - Remove the unused chrono dependency. See the 0.5.0 MQTT prefix change before upgrading from 0.3.x.
@@ -44,4 +53,4 @@ The native acquisition path is Linux classical SocketCAN. ELM BLE/serial/TCP liv
 - `car` and `mqtt_base_topic` are validated (slug; no wildcards).
 - Clippy clean with `-D warnings`.
 
-Earlier releases: see [RELEASE-0.3.0.md](RELEASE-0.3.0.md).
+Earlier releases: see the Git history.

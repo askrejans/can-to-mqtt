@@ -128,7 +128,7 @@ pub async fn run(config: AppConfig, web_only: bool) -> Result<(), crate::error::
         let mut tick = tokio::time::interval(Duration::from_secs(5));
         loop {
             tick.tick().await;
-            let _ = sd_notify::notify(false, &[sd_notify::NotifyState::Watchdog]);
+            let _ = sd_notify::notify(&[sd_notify::NotifyState::Watchdog]);
             enqueue(
                 &status_tx,
                 &status_shared,

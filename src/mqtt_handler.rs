@@ -2,13 +2,12 @@ use crate::config::AppConfig;
 use crate::error::{MqttError, MqttResult};
 use paho_mqtt as mqtt;
 use std::collections::HashMap;
-use std::sync::Mutex;
+use std::sync::{LazyLock, Mutex};
 use std::time::{Duration, SystemTime};
 use tracing::{debug, error, info, warn};
 
-lazy_static::lazy_static! {
-    static ref LAST_VALUES: Mutex<HashMap<String, (String, SystemTime)>> = Mutex::new(HashMap::new());
-}
+type LastValues = HashMap<String, (String, SystemTime)>;
+static LAST_VALUES: LazyLock<Mutex<LastValues>> = LazyLock::new(Mutex::default);
 
 /// Cleanup old entries from LAST_VALUES cache to prevent unbounded growth
 pub fn cleanup_old_values() {

@@ -4,11 +4,10 @@ First-party source from 0.4.0 is GPL-3.0-only. Distribute the exact correspondin
 
 1. Start with the reviewed source commit, an up-to-date compatible lockfile and a clean checkout. Confirm Cargo version/license and CHANGELOG.
 2. Run the checks in `TESTING.md`, including browser checks for UI changes and isolated virtual CAN checks for acquisition changes. Record real physical acceptance separately when available.
-3. Build locally for Linux ARM64 and x86-64 using a target toolchain and C dependency environment. `cargo zigbuild --release --locked --target aarch64-unknown-linux-gnu.2.28` and its `x86_64-unknown-linux-gnu.2.28` counterpart target glibc 2.28. Set `OPENSSL_STATIC=1`; use target-appropriate pkg-config metadata and libudev dependencies. Do not substitute host libudev for a target library.
-4. Execute `can-to-mqtt version` and a real source/MQTT smoke check on a matching Linux host. Inspect `file`, ELF dependencies and required GLIBC versions. A cross compile alone is not an execution test.
-5. Package `can-to-mqtt`, `example.settings.toml`, `README.md`, `LICENSE`, `LICENSING.md`, `THIRD_PARTY_NOTICES.md`, and `contrib/` in each architecture archive. Exclude private configs, keys, tokens, logs, temporary build directories and unrelated product code.
-6. Produce a source archive from the same reviewed commit. Include Cargo.lock, web assets, tests and docs. Record SHA256 sums for every asset and the source commit in the receipt.
-7. Only after explicit review/authorization, push the source, tag `v0.5.0` and create the release with matching notes and assets. This document does not itself authorize a push or public release.
+3. Run `scripts/build_packages.sh`. It cross-builds for Linux ARM64 and x86-64 against glibc 2.28 and writes DEB, RPM, `.tar.gz` and `SHA256SUMS` to `release/<version>/`. Project details are in `scripts/package.env`.
+4. Install the DEB and the RPM in containers of a matching architecture; run `can-to-mqtt version` and `validate-config`. A cross compile alone is not an execution test.
+5. Check that no private configs, keys, tokens or logs are in the packages.
+6. Tag `v<version>` and create the release with the packages, `SHA256SUMS` and the changelog notes.
 
 Suggested repository description: **Read-only Linux CAN telemetry: guided local setup, standard OBD discovery, verified passive signals, and MQTT for racing.** Suggested topics: `socketcan`, `can-bus`, `obd2`, `mqtt`, `telemetry`, `motorsport`, `rust`, `gpl-3-0`.
 
